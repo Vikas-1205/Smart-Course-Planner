@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #dce5d4;
+  --bg-light: #e8efe2;
+  --card-dark: #1a1a1a;
+  --card-light: #ffffff;
+  --card-light-hover: #f5f5f5;
+  --text-dark: #1a1a1a;
+  --text-muted: #6b6b6b;
+  --text-light: #ffffff;
+  --text-light-muted: #a0a0a0;
+  --accent: #4a6741;
+  --accent-light: #6b8f62;
+  --badge-green: #4a6741;
+  --badge-bg: rgba(74, 103, 65, 0.15);
+  --border-light: rgba(0,0,0,0.08);
+  --border-dark: rgba(255,255,255,0.1);
+  --shadow: 0 2px 12px rgba(0,0,0,0.08);
+  --shadow-dark: 0 4px 20px rgba(0,0,0,0.3);
+  --radius: 20px;
+  --radius-sm: 12px;
+  --radius-xs: 8px;
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
